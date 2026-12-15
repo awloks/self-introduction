@@ -334,9 +334,3 @@ footer {
     color: white;
     transform: scale(1.1);
 }
-
-
-/* 測試 Git Revert */
-body {
-    background-color: #FFC0CB;
-}
